@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как играть в «Кровь на часовой башне» — правила для новичков | Weekendy</title>
+<meta name="description" content="Первая партия в Blood on the Clocktower. Объясняем тайные роли, день и ночь, голосование и условия победы простыми словами.">
+<link rel="canonical" href="https://weekendy.ru/bots/clocktower/rules/">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<meta name="theme-color" content="#2A0F3A">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Weekendy">
+<meta property="og:url" content="https://weekendy.ru/bots/clocktower/rules/">
+<meta property="og:title" content="Как играть в «Кровь на часовой башне» — правила для новичков | Weekendy">
+<meta property="og:description" content="Первая партия в Blood on the Clocktower. Объясняем тайные роли, день и ночь, голосование и условия победы простыми словами.">
+<meta property="og:image" content="https://weekendy.ru/bots/clocktower/img/rules-hero.webp">
+<meta property="og:image:alt" content="Рогатая голова в фиолетовом тумане">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../clocktower.css?v=11">
+<script defer src="../clocktower.js?v=6"></script>
+
+<style>
+.rules-hero {
+  --hero-night: #2E1A47;
+  position: relative;
+  overflow: hidden;
+  background: var(--hero-night);
+  color: #f5eff8;
+}
+.rules-hero .shell { position: relative; z-index: 1; }
+.rules-hero h1 { max-width: 13ch; font-size: clamp(2.3rem, 5vw, 5.3rem); line-height: 1.05; }
+.rules-hero .intro { max-width: 59ch; }
+.rules-hero .kicker { color: #DFF59A; }
+.rules-hero .primary { background: #DFF59A; color: var(--hero-night); }
+.rules-hero .outline { color: inherit; }
+.rules-art {
+  position: absolute;
+  inset: 0 0 0 28%;
+  background: url("../img/rules-hero.webp") right center / auto 100% no-repeat;
+  mask-image: linear-gradient(to right, transparent, black 45%);
+  pointer-events: none;
+}
+@media (min-width:769px) {
+  .rules-hero .shell { padding-right: 42%; }
+}
+@media (max-width:768px) {
+  .rules-hero { padding-top: 0; }
+  .rules-art {
+    position: relative;
+    inset: auto;
+    height: clamp(230px,65vw,410px);
+    margin-bottom: 12px;
+    mask-image: linear-gradient(to bottom, black 75%, transparent);
+  }
+  .rules-hero h1 { font-size: clamp(2rem,7.5vw,3.5rem); }
+}
+</style>
+</head>
+<body class="theme-night">
+<svg aria-hidden="true" width="0" height="0" class="print-defs" xmlns="http://www.w3.org/2000/svg"><defs>
+  <filter id="violet-print" color-interpolation-filters="sRGB">
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer>
+      <feFuncR type="table" tableValues=".165 .420 1"/>
+      <feFuncG type="table" tableValues=".059 .176 1"/>
+      <feFuncB type="table" tableValues=".227 .557 1"/>
+    </feComponentTransfer>
+  </filter>
+</defs></svg>
+<a class="skip" href="#main">К содержанию</a>
+<header class="header"><div class="shell header-row">
+<a class="brand" href="../"><span class="brand-mark" aria-hidden="true">✷</span> Башня</a>
+<nav class="desktop-nav" aria-label="Разделы Башни"><a href="../#about">Об игре</a><a href="../rules/">Новичкам</a><a href="../#roles">Роли и сценарии</a><a href="../#trainer">Тренажёр</a><a href="../#play">Где поиграть</a></nav>
+<details class="mobile-menu"><summary>Меню</summary><nav aria-label="Разделы Башни"><a href="../#about">Об игре</a><a href="../rules/">Новичкам</a><a href="../#roles">Роли и сценарии</a><a href="../#trainer">Тренажёр</a><a href="../#play">Где поиграть</a></nav></details>
+<a class="button primary compact" href="../#play">Записаться</a>
+<button class="theme-switch" type="button" aria-label="Дневная тема" aria-pressed="false" hidden>
+  <span aria-hidden="true">День</span><span aria-hidden="true">Ночь</span>
+</button>
+</div></header>
+<main id="main"><section class="article-top rules-hero"><div class="rules-art" aria-hidden="true"></div><div class="shell"><a class="back" href="../">Кровь на часовой башне</a><p class="kicker">Первая партия</p><h1>Как играть в «Кровь на часовой башне»</h1><p class="intro">В начале партии вы узнаёте только свою роль. Вместе с другими игроками предстоит восстановить картину по подсказкам, разговорам и тому, что случилось ночью.</p><div class="actions"><a class="button primary" href="../#play">Записаться на игру</a><a class="button outline" href="https://t.me/BloodOnClocktower_bot?start=weekendy_train">Тренировать роли</a></div></div></section><article class="prose shell">
+<h2>Перед началом</h2><p>У каждого есть тайная роль и команда. Рассказчик ведёт партию, следит за эффектами способностей и отвечает на вопросы о правилах. Команда добра обычно побеждает, когда погибает Демон. Команда зла обычно побеждает, когда остаются двое живых игроков.</p>
+<h2>Ночь</h2><p>Все закрывают глаза. Рассказчик будит нужные роли по очереди. Одни персонажи выбирают игрока для своей способности, другие получают подсказку. Какие именно роли действуют ночью и когда, зависит от сценария.</p>
+<h2>День</h2><p>Игроки обсуждают версии и могут разговаривать наедине. В конце дня проходят номинации и голосование. Если кто-то набрал нужное число голосов и опередил остальных кандидатов, город его казнит.</p>
+<h2>Что делать, если персонаж погиб?</h2><p>Вы остаетесь в игре, продолжаете общаться и побеждаете вместе со своей командой. После гибели у вас остаётся один голос на всю оставшуюся партию, поэтому им можно воспользоваться в важный момент.</p>
+<h2>Пример первой подсказки</h2><p>Сыщик увидел двух игроков и узнал, что один из них может быть Бароном. Утром Сыщик может поговорить с обоими, прежде чем поделиться своей версией с городом.</p><p><a href="../roles/investigator/">Как работает Сыщик</a> · <a href="../scenarios/trouble-brewing/">Знакомство с Trouble Brewing</a></p>
+<h2>Чем игра напоминает «Мафию»?</h2><p>Здесь тоже есть скрытые команды, ночь и дневное голосование. В «Башне» участники собирают сведения от разных ролей, а выбывшие продолжают участвовать в разговорах. Из-за опьянения или отравления подсказка может оказаться неверной.</p>
+</article></main>
+<footer class="footer"><div class="shell">
+<div class="footer-grid"><div><a class="brand" href="../"><span class="brand-mark" aria-hidden="true">✷</span> Башня</a><p>Кровь на часовой башне<br>Очная игра и тренажёр ролей</p></div>
+<nav aria-label="Об игре"><strong>Об игре</strong><a href="../rules/">Первая партия</a><a href="../#roles">Роли и сценарии</a><a href="../#faq">Частые вопросы</a></nav>
+<nav aria-label="Ссылки"><strong>Ссылки</strong><a href="../#play">Записаться на игру</a><a href="https://t.me/BloodOnClocktower_bot?start=weekendy_train">Открыть бота</a></nav></div>
+</div></footer>
+</body>
+</html>
